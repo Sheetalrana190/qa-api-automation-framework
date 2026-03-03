@@ -1,0 +1,11 @@
+<!--
+  Minimal JMeter plan placeholder.
+  How to use:
+  1) Open in Apache JMeter (GUI)
+  2) Update SERVER_NAME and SERVER_PORT variables
+  3) Add Thread Group + HTTP Request samplers for:
+     - GET /users
+     - POST /users
+     - GET /health
+  4) Run and export results (JTL) for your portfolio
+-->
